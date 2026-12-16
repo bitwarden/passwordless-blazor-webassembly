@@ -10,6 +10,16 @@
 
 TODO
 
+## Building from source
+
+Building the SDK needs:
+
+- The .NET 6, 7, and 8 SDKs, or a newer SDK that can target them.
+- Node.js at the version in [`.nvmrc`](.nvmrc).
+- Corepack, which installs the pnpm version pinned in `src/Passwordless.BlazorWebAssembly/package.json`. Run `corepack enable` once. Node.js 25 and later don't include Corepack, so install it first with `npm install -g corepack`.
+
+`dotnet build` runs `corepack pnpm install --frozen-lockfile` for you, so you don't need to install pnpm yourself.
+
 ## Configuration
 
 ## Using

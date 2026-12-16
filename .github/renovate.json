@@ -4,6 +4,12 @@
   "enabledManagers": ["github-actions", "npm", "nuget"],
   "packageRules": [
     {
+      "description": "The pnpm version in packageManager must stay on the AppSec-approved version (VULN-545 C1); change it by hand after approval",
+      "matchManagers": ["npm"],
+      "matchDepTypes": ["packageManager"],
+      "enabled": false
+    },
+    {
       "groupName": "gh minor",
       "matchManagers": ["github-actions"],
       "matchUpdateTypes": ["minor", "patch"]
